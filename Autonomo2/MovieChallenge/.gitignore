@@ -1,0 +1,29 @@
+# Cachés y resultados de Gradle
+.gradle/
+.gradle-user-home/
+**/build/
+*.class
+
+# Archivos temporales de IDE y editores
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+bin/
+out/
+*.swp
+*~
+
+# Datos de clasificación: incluye JSON, temporales, respaldos y copias de recuperación.
+data/leaderboard*
+data/ranking*
+
+# Originales de imágenes; solo img contiene los recursos de ejecución.
+/personajes/
+
+# Registros locales de comprobación gráfica; las capturas documentan la GUI.
+/docs/gui-verification/*.log
+/docs/udp-verification/*.log
+/docs/udp-selector-verification/*.log

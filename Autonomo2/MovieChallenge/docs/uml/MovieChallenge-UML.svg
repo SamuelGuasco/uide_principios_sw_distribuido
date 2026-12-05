@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1160" viewBox="0 0 1280 1160" role="img" aria-labelledby="title desc"><title id="title">MovieChallenge ? Diagrama de clases principal</title><desc id="desc">Doce clases en TCP, Common y UDP. Exportaci?n local de los textos, posiciones y relaciones del archivo Draw.io.</desc><defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1 L9 5 L1 9" fill="none" stroke="black"/></marker></defs><rect width="1280" height="1160" fill="white"/>
+<rect x="30.0" y="65.0" width="1220.0" height="235.0" fill="#EDF3FB" stroke="#87929C"/>
+<path d="M30.0 95.0 L1250.0 95.0" stroke="black" stroke-width="0.6"/>
+<text x="42.0" y="87.0" font-family="Helvetica,Arial,sans-serif" font-size="17.0" fill="black" text-anchor="start" font-weight="bold" text-decoration="none" xml:space="preserve">TCP</text>
+<rect x="30.0" y="350.0" width="1220.0" height="500.0" fill="#EFF6EF" stroke="#87929C"/>
+<path d="M30.0 380.0 L1250.0 380.0" stroke="black" stroke-width="0.6"/>
+<text x="42.0" y="372.0" font-family="Helvetica,Arial,sans-serif" font-size="17.0" fill="black" text-anchor="start" font-weight="bold" text-decoration="none" xml:space="preserve">Common</text>
+<rect x="470.0" y="890.0" width="760.0" height="235.0" fill="#FCF3E9" stroke="#87929C"/>
+<path d="M470.0 920.0 L1230.0 920.0" stroke="black" stroke-width="0.6"/>
+<text x="482.0" y="912.0" font-family="Helvetica,Arial,sans-serif" font-size="17.0" fill="black" text-anchor="start" font-weight="bold" text-decoration="none" xml:space="preserve">UDP</text>
+<path d="M330.0 198.0 L490.0 198.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M1070.0 284.0 L1070.0 325.0 L490.0 325.0 L490.0 400.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="686.8" y="306.0" width="186.4" height="17" fill="white"/><text x="780.0" y="318.0" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="black">crea una sesión por conexión</text>
+<path d="M350.0 486.0 L330.0 486.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M630.0 486.0 L650.0 486.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M930.0 486.0 L950.0 486.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M532.0 284.0 L532.0 310.0 L12.0 310.0 L12.0 736.0 L50.0 736.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M420.0 572.0 L420.0 610.0 L190.0 610.0 L190.0 650.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<path d="M630.0 937.0 L630.0 822.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="580.9" y="860.5" width="98.2" height="17" fill="white"/><text x="630.0" y="872.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="black">fragmenta JPEG</text>
+<path d="M1070.0 937.0 L1070.0 822.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="1024.05" y="860.5" width="91.89999999999999" height="17" fill="white"/><text x="1070.0" y="872.5" text-anchor="middle" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="black">reagrupa JPEG</text>
+<path d="M490.0 1005.8 L450.0 1005.8 L450.0 865.0 L28.0 865.0 L28.0 443.0 L50.0 443.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)"/>
+<path d="M930.0 971.4 L900.0 971.4 L900.0 876.0 L274.0 876.0 L274.0 822.0" fill="none" stroke="black" stroke-width="1" marker-end="url(#arrow)" stroke-dasharray="5 4"/>
+<rect x="50.0" y="112.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M50.0 146.0 L330.0 146.0" stroke="black" stroke-width="0.6"/>
+<text x="190.0" y="134.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">ClientController</text>
+<text x="59.0" y="167.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− connection : TcpConnection</text>
+<text x="59.0" y="183.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− score : int</text>
+<path d="M50.0 198.0 L330.0 198.0" stroke="black" stroke-width="0.6"/>
+<text x="59.0" y="219.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ connect(playerName : String) : void</text>
+<text x="59.0" y="235.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ startGame() : void</text>
+<text x="59.0" y="251.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ guess(answer : String) : void</text>
+<rect x="490.0" y="112.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M490.0 146.0 L770.0 146.0" stroke="black" stroke-width="0.6"/>
+<text x="630.0" y="134.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">TcpConnection</text>
+<text x="499.0" y="167.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− host : String</text>
+<text x="499.0" y="183.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− port : int</text>
+<path d="M490.0 198.0 L770.0 198.0" stroke="black" stroke-width="0.6"/>
+<text x="499.0" y="219.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ connect() : CompletableFuture&lt;Void&gt;</text>
+<text x="499.0" y="235.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ send(...) : CompletableFuture&lt;Void&gt;</text>
+<text x="499.0" y="251.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ quitAndClose() : CompletableFuture&lt;Void&gt;</text>
+<rect x="930.0" y="112.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M930.0 146.0 L1210.0 146.0" stroke="black" stroke-width="0.6"/>
+<text x="1070.0" y="134.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">TcpGameServer</text>
+<text x="939.0" y="167.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− resources : GameResources</text>
+<text x="939.0" y="183.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− leaderboard : Leaderboard</text>
+<path d="M930.0 198.0 L1210.0 198.0" stroke="black" stroke-width="0.6"/>
+<text x="939.0" y="219.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ start() : void</text>
+<text x="939.0" y="235.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− serve(socket : Socket) : void</text>
+<text x="939.0" y="251.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ close() : void</text>
+<rect x="50.0" y="400.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M50.0 434.0 L330.0 434.0" stroke="black" stroke-width="0.6"/>
+<text x="190.0" y="422.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">CharacterCatalog</text>
+<text x="59.0" y="455.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− characters : List&lt;MovieCharacter&gt;</text>
+<text x="59.0" y="471.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− images : CatalogImages</text>
+<path d="M50.0 486.0 L330.0 486.0" stroke="black" stroke-width="0.6"/>
+<text x="59.0" y="507.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ findByAnswer(answer : String)</text>
+<text x="59.0" y="523.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">    : Optional&lt;MovieCharacter&gt;</text>
+<text x="59.0" y="539.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ characters() : List&lt;MovieCharacter&gt;</text>
+<rect x="350.0" y="400.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M350.0 434.0 L630.0 434.0" stroke="black" stroke-width="0.6"/>
+<text x="490.0" y="422.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">GameSession</text>
+<text x="359.0" y="455.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− score : int</text>
+<text x="359.0" y="471.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− attempts : Map&lt;String, Integer&gt;</text>
+<text x="359.0" y="487.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− deadline : long</text>
+<path d="M350.0 486.0 L630.0 486.0" stroke="black" stroke-width="0.6"/>
+<text x="359.0" y="507.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ handle(request : Message) : void</text>
+<text x="359.0" y="523.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− guess(request : Message) : void</text>
+<text x="359.0" y="539.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ close() : void</text>
+<rect x="650.0" y="400.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M650.0 434.0 L930.0 434.0" stroke="black" stroke-width="0.6"/>
+<text x="790.0" y="422.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">Leaderboard</text>
+<text x="659.0" y="455.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− completed : Map&lt;UUID, Entry&gt;</text>
+<text x="659.0" y="471.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− store : LeaderboardStore</text>
+<path d="M650.0 486.0 L930.0 486.0" stroke="black" stroke-width="0.6"/>
+<text x="659.0" y="507.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ record(...) : void</text>
+<text x="659.0" y="523.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ top() : List&lt;Entry&gt;</text>
+<text x="659.0" y="539.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ flush(timeout : Duration) : void</text>
+<rect x="950.0" y="400.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M950.0 434.0 L1230.0 434.0" stroke="black" stroke-width="0.6"/>
+<text x="1090.0" y="422.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">LeaderboardStore</text>
+<text x="959.0" y="455.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− file : Path</text>
+<text x="959.0" y="471.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− writable : boolean</text>
+<path d="M950.0 486.0 L1230.0 486.0" stroke="black" stroke-width="0.6"/>
+<text x="959.0" y="507.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ load() : List&lt;Leaderboard.Entry&gt;</text>
+<text x="959.0" y="523.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ save(entries : List&lt;Leaderboard.Entry&gt;)</text>
+<text x="959.0" y="539.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">    : void</text>
+<rect x="50.0" y="650.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M50.0 684.0 L330.0 684.0" stroke="black" stroke-width="0.6"/>
+<text x="190.0" y="672.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">Protocol</text>
+<text x="59.0" y="705.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">+ VERSION : String = &quot;1.0&quot;</text>
+<path d="M50.0 736.0 L330.0 736.0" stroke="black" stroke-width="0.6"/>
+<text x="59.0" y="757.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">+ serialize(message : Message) : byte[]</text>
+<text x="59.0" y="773.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">+ deserialize(bytes : byte[]) : Message</text>
+<rect x="490.0" y="650.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M490.0 684.0 L770.0 684.0" stroke="black" stroke-width="0.6"/>
+<text x="630.0" y="672.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">UdpFragments</text>
+<text x="499.0" y="705.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">+ MAX_DATAGRAM_BYTES : int = 1024</text>
+<text x="499.0" y="721.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">+ DATA_CHARS : int</text>
+<path d="M490.0 736.0 L770.0 736.0" stroke="black" stroke-width="0.6"/>
+<text x="499.0" y="757.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">+ fragment(image : byte[],</text>
+<text x="499.0" y="773.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">    requestId : UUID, transferId : UUID)</text>
+<text x="499.0" y="789.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="underline" xml:space="preserve">    : List&lt;byte[]&gt;</text>
+<rect x="930.0" y="650.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M930.0 684.0 L1210.0 684.0" stroke="black" stroke-width="0.6"/>
+<text x="1070.0" y="672.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">UdpReassembler</text>
+<text x="939.0" y="705.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− clock : Clock</text>
+<path d="M930.0 736.0 L1210.0 736.0" stroke="black" stroke-width="0.6"/>
+<text x="939.0" y="757.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ accept(remote : InetSocketAddress,</text>
+<text x="939.0" y="773.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">    datagram : byte[]) : Optional&lt;byte[]&gt;</text>
+<text x="939.0" y="789.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ expire() : int</text>
+<rect x="490.0" y="937.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M490.0 971.0 L770.0 971.0" stroke="black" stroke-width="0.6"/>
+<text x="630.0" y="959.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">UdpImageServer</text>
+<text x="499.0" y="992.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− catalog : CharacterCatalog</text>
+<text x="499.0" y="1008.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− images : Map&lt;String, byte[]&gt;</text>
+<path d="M490.0 1023.0 L770.0 1023.0" stroke="black" stroke-width="0.6"/>
+<text x="499.0" y="1044.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ start() : void</text>
+<text x="499.0" y="1060.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− process(...) : void</text>
+<text x="499.0" y="1076.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ close() : void</text>
+<rect x="930.0" y="937.0" width="280.0" height="172.0" fill="#FFFFFF" stroke="#000000"/>
+<path d="M930.0 971.0 L1210.0 971.0" stroke="black" stroke-width="0.6"/>
+<text x="1070.0" y="959.0" font-family="Helvetica,Arial,sans-serif" font-size="16.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">UdpImageClient</text>
+<text x="939.0" y="992.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− host : String</text>
+<text x="939.0" y="1008.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">− port : int</text>
+<path d="M930.0 1023.0 L1210.0 1023.0" stroke="black" stroke-width="0.6"/>
+<text x="939.0" y="1044.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ catalog()</text>
+<text x="939.0" y="1060.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">    : CompletableFuture&lt;List&lt;String&gt;&gt;</text>
+<text x="939.0" y="1076.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ search(characterName : String)</text>
+<text x="939.0" y="1092.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">    : CompletableFuture&lt;TransferResult&gt;</text>
+<text x="630.0" y="44.0" font-family="Helvetica,Arial,sans-serif" font-size="23.0" fill="black" text-anchor="middle" font-weight="bold" text-decoration="none" xml:space="preserve">MovieChallenge — Diagrama de clases principal</text>
+<text x="49.0" y="951.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">+ público · − privado · subrayado: estático</text>
+<text x="49.0" y="967.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">Línea continua: asociación</text>
+<text x="49.0" y="983.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">Línea discontinua: dependencia</text>
+<text x="49.0" y="999.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">(...) indica parámetros omitidos.</text>
+<text x="49.0" y="1015.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve"></text>
+<text x="49.0" y="1031.0" font-family="Helvetica,Arial,sans-serif" font-size="12.0" fill="black" text-anchor="start" font-weight="normal" text-decoration="none" xml:space="preserve">Vista principal: se omiten clases auxiliares.</text>
+</svg>

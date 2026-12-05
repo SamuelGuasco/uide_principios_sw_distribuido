@@ -1,0 +1,71 @@
+plugins {
+    id 'base'
+}
+
+subprojects {
+    apply plugin: 'java-library'
+
+    group = 'ec.edu.uide.moviechallenge'
+    version = '0.1.0'
+
+    repositories {
+        mavenCentral()
+    }
+
+    // Todos los módulos compilan con Java 21 y codificación explícita.
+    java {
+        toolchain {
+            languageVersion = JavaLanguageVersion.of(21)
+        }
+    }
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.release = 21
+    }
+    tasks.withType(Javadoc).configureEach {
+        options.encoding = 'UTF-8'
+    }
+}
+
+// Las tareas raíz también incluyen la limpieza y construcción de los módulos.
+tasks.named('clean') {
+    dependsOn subprojects.collect { "${it.path}:clean" }
+}
+tasks.named('build') {
+    dependsOn subprojects.collect { "${it.path}:build" }
+}
+
+def applications = [
+    runTcpServer: ['tcp', 'TcpServer', false],
+    runTcpClient: ['tcp', 'TcpClient', true],
+    runUdpServer: ['udp', 'UdpServer', false],
+    runUdpClient: ['udp', 'UdpClient', true]
+]
+
+applications.each { taskName, application ->
+    def module = project(":${application[0]}")
+    tasks.register(taskName, JavaExec) {
+        group = 'application'
+        description = "Ejecuta ${application[1]}."
+        dependsOn "${module.path}:classes"
+        classpath = module.sourceSets.main.runtimeClasspath
+        mainClass = "ec.edu.uide.moviechallenge.${application[0]}.${application[1]}"
+        javaLauncher = module.javaToolchains.launcherFor {
+            languageVersion = JavaLanguageVersion.of(21)
+        }
+        systemProperty 'file.encoding', 'UTF-8'
+        // En Java 21 la codificación de consola es independiente de file.encoding.
+        systemProperty 'stdout.encoding', 'UTF-8'
+        systemProperty 'stderr.encoding', 'UTF-8'
+        if (taskName == 'runTcpServer' || taskName == 'runUdpServer') {
+            standardInput = System.in
+            systemProperty 'moviechallenge.resources', providers.gradleProperty('resources')
+                .getOrElse(rootProject.projectDir.absolutePath)
+        }
+        // El servidor recibe solo el puerto; el cliente recibe host y puerto.
+        def port = providers.gradleProperty('port').getOrElse('8080')
+        args = application[2]
+            ? [providers.gradleProperty('host').getOrElse('localhost'), port]
+            : [port]
+    }
+}

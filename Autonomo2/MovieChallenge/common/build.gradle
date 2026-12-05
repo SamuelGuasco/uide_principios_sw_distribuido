@@ -1,0 +1,13 @@
+dependencies {
+    // Se comparte la biblioteca JSON con ambos módulos de transporte.
+    api 'org.json:json:20260814'
+    testImplementation platform('org.junit:junit-bom:5.13.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    systemProperty 'file.encoding', 'UTF-8'
+    systemProperty 'java.awt.headless', 'true'
+}

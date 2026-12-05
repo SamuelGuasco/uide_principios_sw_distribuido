@@ -1,0 +1,2 @@
+rootProject.name = 'MovieChallenge'
+include 'common', 'tcp', 'udp'

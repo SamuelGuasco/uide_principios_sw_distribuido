@@ -1,0 +1,82 @@
+{
+  "characters": [
+    {
+      "id": "darth-vader",
+      "name": "Darth Vader",
+      "franchise": "Star Wars",
+      "aliases": ["Darth Vader", "Anakin Skywalker"],
+      "image": "darth-vader.jpg",
+      "clues": [
+        "Alguna vez fui un caballero Jedi.",
+        "Utilizo un sable de luz rojo.",
+        "Sirvo al Imperio Galáctico.",
+        "Soy el padre de Luke Skywalker."
+      ]
+    },
+    {
+      "id": "harry-potter",
+      "name": "Harry Potter",
+      "franchise": "Harry Potter",
+      "aliases": ["Harry Potter"],
+      "image": "harry-potter.jpg",
+      "clues": [
+        "Estudié en un colegio de magia.",
+        "Mis mejores amigos son Ron y Hermione.",
+        "Tengo una cicatriz en forma de rayo.",
+        "Soy conocido como el niño que sobrevivió."
+      ]
+    },
+    {
+      "id": "jack-sparrow",
+      "name": "Jack Sparrow",
+      "franchise": "Piratas del Caribe",
+      "aliases": ["Jack Sparrow", "Capitán Jack Sparrow"],
+      "image": "jack-sparrow.jpg",
+      "clues": [
+        "Navego por los mares del Caribe.",
+        "Tengo una brújula poco convencional.",
+        "Soy capitán de la Perla Negra.",
+        "Siempre insisto en que me llamen capitán."
+      ]
+    },
+    {
+      "id": "iron-man",
+      "name": "Iron Man",
+      "franchise": "Marvel",
+      "aliases": ["Iron Man", "Tony Stark"],
+      "image": "iron-man.jpg",
+      "clues": [
+        "Soy un inventor multimillonario.",
+        "Construí una armadura para escapar de mi cautiverio.",
+        "Formo parte de los Vengadores.",
+        "Mi verdadero nombre es Tony Stark."
+      ]
+    },
+    {
+      "id": "batman",
+      "name": "Batman",
+      "franchise": "The Dark Knight",
+      "aliases": ["Batman", "Bruce Wayne"],
+      "image": "batman.jpg",
+      "clues": [
+        "Combato el crimen sin superpoderes.",
+        "Mi mayordomo se llama Alfred.",
+        "Protejo Ciudad Gótica.",
+        "Mi mayor enemigo es el Joker."
+      ]
+    },
+    {
+      "id": "shrek",
+      "name": "Shrek",
+      "franchise": "Shrek",
+      "aliases": ["Shrek"],
+      "image": "shrek.jpg",
+      "clues": [
+        "Prefiero vivir lejos de los demás.",
+        "Mi mejor amigo es un burro parlante.",
+        "Estoy enamorado de la princesa Fiona.",
+        "Soy un ogro verde que vive en un pantano."
+      ]
+    }
+  ]
+}

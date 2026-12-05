@@ -1,0 +1,13 @@
+dependencies {
+    implementation project(':common')
+    implementation 'com.formdev:flatlaf:3.8'
+    testImplementation platform('org.junit:junit-bom:5.13.4')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+
+tasks.named('test', Test) {
+    useJUnitPlatform()
+    systemProperty 'file.encoding', 'UTF-8'
+    systemProperty 'java.awt.headless', 'true'
+}
